@@ -2,3 +2,5 @@ Collaboration Demo Project
 Version 1.0
 Feature:
 This project demonstrates GitHub collaboration.
+
+Version 2.0 from branch 2
